@@ -16,6 +16,9 @@
 # Mono auto generated files
 mono_crash.*
 
+# Dummy Data Generator 실행 시 생성되는 CSV 기반 DB 파일
+/DummyDataGenerator-donggeon-0119/data/
+
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
